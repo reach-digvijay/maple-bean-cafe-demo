@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maple &amp; Bean — Neighbourhood Café · Handcrafted Coffee &amp; Fresh Bites</title>
+  <meta name="description" content="Maple & Bean is your neighbourhood corner for handcrafted coffee, fresh bakes and moments worth slowing down for.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E☕%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo" aria-label="Maple and Bean home">
+        <svg class="nav__logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M17 9h1.2a3 3 0 0 1 0 6H17"/>
+          <path d="M4 9h13v5.5A5.5 5.5 0 0 1 11.5 20h-2A5.5 5.5 0 0 1 4 14.5V9z"/>
+          <path d="M8 2.5c0 1.1-.9 1.4-.9 2.6M12 2.5c0 1.1-.9 1.4-.9 2.6"/>
+        </svg>
+        <span>Maple <em>&amp;</em> Bean</span>
+      </a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#menu" class="nav__link">Menu</a></li>
+        <li><a href="#story" class="nav__link">Our Story</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+        <li><a href="#visit" class="nav__link">Visit Us</a></li>
+        <li class="nav__links-cta"><a href="#visit" class="btn btn--primary">Order / Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a href="#visit" class="btn btn--primary nav__cta">Order / Contact</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero__content container">
+        <span class="hero__tagline">✦&nbsp;&nbsp;Freshly brewed, locally loved&nbsp;&nbsp;✦</span>
+        <h1 class="hero__title">
+          <span class="line">Good Coffee.</span>
+          <span class="line accent">Fresh Bites.</span>
+          <span class="line">Better Days.</span>
+        </h1>
+        <p class="hero__subtitle">Your neighbourhood corner for handcrafted coffee, delicious food, and moments worth slowing down for.</p>
+        <div class="hero__buttons">
+          <a href="#menu" class="btn btn--primary btn--lg">Explore Our Menu</a>
+          <a href="#visit" class="btn btn--ghost btn--lg">Find Us</a>
+        </div>
+        <p class="hero__meta">Open daily · 8:00 AM – 10:00 PM · Indiranagar, Bengaluru</p>
+      </div>
+      <a href="#menu" class="hero__scroll" aria-label="Scroll to menu">
+        <span class="hero__scroll-wheel"></span>
+      </a>
+    </section>
+
+    <!-- ================= MARQUEE STRIP ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Handcrafted Coffee</span><i>✦</i><span>Fresh Bakes Daily</span><i>✦</i><span>Locally Roasted Beans</span><i>✦</i><span>Cosy Corners</span><i>✦</i><span>Community First</span><i>✦</i>
+        <span>Handcrafted Coffee</span><i>✦</i><span>Fresh Bakes Daily</span><i>✦</i><span>Locally Roasted Beans</span><i>✦</i><span>Cosy Corners</span><i>✦</i><span>Community First</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= MENU ================= -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Our Menu</span>
+          <h2>A Taste of Maple &amp; Bean</h2>
+          <p>Simple ingredients, fresh flavours, and something delicious for every mood.</p>
+        </div>
+
+        <div class="menu__filters reveal" role="group" aria-label="Filter menu categories">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="coffee">Coffee &amp; Beverages</button>
+          <button class="filter-btn" data-filter="breakfast">Breakfast</button>
+          <button class="filter-btn" data-filter="bakery">Bakery &amp; Desserts</button>
+          <button class="filter-btn" data-filter="sandwiches">Sandwiches &amp; Snacks</button>
+        </div>
+
+        <div class="menu__grid" id="menuGrid">
+
+          <!-- Coffee & Beverages -->
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80" alt="Classic cappuccino with latte art" loading="lazy">
+              <span class="menu-card__badge">Popular</span>
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Coffee &amp; Beverages</p>
+              <div class="menu-card__row">
+                <h3>Classic Cappuccino</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹180</span>
+              </div>
+              <p>Rich espresso with perfectly steamed milk.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="Café latte with rosetta latte art" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Coffee &amp; Beverages</p>
+              <div class="menu-card__row">
+                <h3>Café Latte</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹200</span>
+              </div>
+              <p>Smooth espresso blended with creamy milk.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=800&q=80" alt="Iced americano served over ice" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Coffee &amp; Beverages</p>
+              <div class="menu-card__row">
+                <h3>Iced Americano</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹160</span>
+              </div>
+              <p>Refreshing espresso served over ice.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=800&q=80" alt="Caramel macchiato with caramel drizzle" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Coffee &amp; Beverages</p>
+              <div class="menu-card__row">
+                <h3>Caramel Macchiato</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹230</span>
+              </div>
+              <p>Espresso, silky milk, and caramel drizzle.</p>
+            </div>
+          </article>
+
+          <!-- Breakfast -->
+          <article class="menu-card reveal" data-category="breakfast">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=800&q=80" alt="Avocado toast on sourdough" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Breakfast</p>
+              <div class="menu-card__row">
+                <h3>Avocado Toast</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹280</span>
+              </div>
+              <p>Toasted sourdough topped with creamy avocado.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="breakfast">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80" alt="Fluffy pancakes with maple syrup and berries" loading="lazy">
+              <span class="menu-card__badge">Chef's Pick</span>
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Breakfast</p>
+              <div class="menu-card__row">
+                <h3>Classic Pancakes</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹250</span>
+              </div>
+              <p>Fluffy pancakes served with maple syrup.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="breakfast">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=800&q=80" alt="Hearty English breakfast plate with eggs" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Breakfast</p>
+              <div class="menu-card__row">
+                <h3>English Breakfast</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹350</span>
+              </div>
+              <p>A hearty breakfast with eggs, toast, and sides.</p>
+            </div>
+          </article>
+
+          <!-- Bakery & Desserts -->
+          <article class="menu-card reveal" data-category="bakery">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Freshly baked golden butter croissants" loading="lazy">
+              <span class="menu-card__badge">Baked Daily</span>
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Bakery &amp; Desserts</p>
+              <div class="menu-card__row">
+                <h3>Butter Croissant</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹140</span>
+              </div>
+              <p>Freshly baked, golden and flaky.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="bakery">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80" alt="Rich chocolate brownie squares" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Bakery &amp; Desserts</p>
+              <div class="menu-card__row">
+                <h3>Chocolate Brownie</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹160</span>
+              </div>
+              <p>Rich chocolate brownie with a soft centre.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="bakery">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=800&q=80" alt="Creamy blueberry cheesecake slice" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Bakery &amp; Desserts</p>
+              <div class="menu-card__row">
+                <h3>Blueberry Cheesecake</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹220</span>
+              </div>
+              <p>Creamy cheesecake with blueberry topping.</p>
+            </div>
+          </article>
+
+          <!-- Sandwiches & Snacks -->
+          <article class="menu-card reveal" data-category="sandwiches">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80" alt="Grilled vegetable sandwich" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Sandwiches &amp; Snacks</p>
+              <div class="menu-card__row">
+                <h3>Grilled Veg Sandwich</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹220</span>
+              </div>
+              <p>Grilled sandwich packed with fresh vegetables.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="sandwiches">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1550507992-eb63ffee0847?auto=format&fit=crop&w=800&q=80" alt="Layered classic club sandwich" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Sandwiches &amp; Snacks</p>
+              <div class="menu-card__row">
+                <h3>Classic Club Sandwich</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹290</span>
+              </div>
+              <p>A delicious layered sandwich with fresh fillings.</p>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="sandwiches">
+            <div class="menu-card__media">
+              <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=800&q=80" alt="Crispy garlic cheese toast" loading="lazy">
+            </div>
+            <div class="menu-card__body">
+              <p class="menu-card__cat">Sandwiches &amp; Snacks</p>
+              <div class="menu-card__row">
+                <h3>Garlic Cheese Toast</h3>
+                <span class="menu-card__dots"></span>
+                <span class="menu-card__price">₹180</span>
+              </div>
+              <p>Crispy toast topped with garlic and melted cheese.</p>
+            </div>
+          </article>
+
+        </div>
+        <p class="menu__note reveal">All prices are inclusive of taxes · Oat &amp; almond milk available on request · Ask our barista about today's special bake.</p>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT / OUR STORY ================= -->
+    <section class="section about" id="story">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img class="about__img-main" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" alt="Guests enjoying the warm interior of Maple and Bean café" loading="lazy">
+          <img class="about__img-small" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=500&q=80" alt="Barista pouring latte art" loading="lazy">
+          <div class="about__badge">
+            <strong>Since 2016</strong>
+            <span>Pouring with love</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow">Our Story</span>
+          <h2>A little corner of calm in the middle of the city.</h2>
+          <p>Maple &amp; Bean began with a simple idea — that a neighbourhood deserves a place where the coffee is honest, the food is made fresh each morning, and nobody is ever rushed out of their seat.</p>
+          <p>Eight years on, we're still roasting in small batches, still baking before sunrise, and still learning the names of everyone who walks through our door.</p>
+
+          <ul class="about__features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Locally roasted, small-batch beans
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Baked fresh in-house every morning
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Responsibly sourced, fair-trade ingredients
+            </li>
+          </ul>
+
+          <div class="about__stats">
+            <div class="stat"><strong>8+</strong><span>Years of brewing</span></div>
+            <div class="stat"><strong>40k+</strong><span>Cups poured</span></div>
+            <div class="stat"><strong>4.9<span class="stat__star">★</span></strong><span>Guest rating</span></div>
+          </div>
+
+          <a href="#visit" class="btn btn--primary">Come Say Hello</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Gallery</span>
+          <h2>Moments at Maple &amp; Bean</h2>
+          <p>A glimpse into our everyday — warm light, good company, and the occasional perfect pour.</p>
+        </div>
+
+        <div class="gallery__grid reveal">
+          <figure class="gallery__item g1" data-caption="Our little corner on Rosewood Lane">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80" alt="Warm café interior with wooden tables" loading="lazy">
+            <figcaption>Our little corner on Rosewood Lane</figcaption>
+          </figure>
+          <figure class="gallery__item g2" data-caption="The morning pour">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=700&q=80" alt="Barista pouring latte art" loading="lazy">
+            <figcaption>The morning pour</figcaption>
+          </figure>
+          <figure class="gallery__item g3" data-caption="Fresh from the oven">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Freshly baked croissants" loading="lazy">
+            <figcaption>Fresh from the oven</figcaption>
+          </figure>
+          <figure class="gallery__item g4" data-caption="Your table is waiting">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=80" alt="Coffee cup on a café table" loading="lazy">
+            <figcaption>Your table is waiting</figcaption>
+          </figure>
+          <figure class="gallery__item g5" data-caption="Window seats &amp; slow mornings">
+            <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=700&q=80" alt="Café window seat with coffee" loading="lazy">
+            <figcaption>Window seats &amp; slow mornings</figcaption>
+          </figure>
+          <figure class="gallery__item g6" data-caption="Weekend pancakes">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=700&q=80" alt="Pancakes with berries and syrup" loading="lazy">
+            <figcaption>Weekend pancakes</figcaption>
+          </figure>
+          <figure class="gallery__item g7" data-caption="Good company, always">
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" alt="Friends chatting inside the café" loading="lazy">
+            <figcaption>Good company, always</figcaption>
+          </figure>
+          <figure class="gallery__item g8" data-caption="Beans, roasted right">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=700&q=80" alt="Roasted coffee beans" loading="lazy">
+            <figcaption>Beans, roasted right</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VISIT US ================= -->
+    <section class="section visit" id="visit">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Visit Us</span>
+          <h2>Find your favourite seat.</h2>
+          <p>Drop by for a cup, reserve a table, or just say hello — we'd love to see you.</p>
+        </div>
+
+        <div class="visit__grid">
+          <div class="visit__info reveal">
+            <div class="visit-card">
+              <div class="visit-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3>Where to find us</h3>
+                <p>12, Rosewood Lane, Indiranagar,<br>Bengaluru, Karnataka 560038</p>
+              </div>
+            </div>
+
+            <div class="visit-card">
+              <div class="visit-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              </div>
+              <div>
+                <h3>Opening hours</h3>
+                <p>Monday – Friday · 8:00 AM – 10:00 PM<br>Saturday – Sunday · 9:00 AM – 11:00 PM</p>
+              </div>
+            </div>
+
+            <div class="visit-card">
+              <div class="visit-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+              </div>
+              <div>
+                <h3>Get in touch</h3>
+                <p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="mailto:hello@mapleandbean.in">hello@mapleandbean.in</a></p>
+              </div>
+            </div>
+          </div>
+
+          <form class="visit__form reveal" id="contactForm" novalidate>
+            <h3>Reserve a table</h3>
+            <p class="visit__form-sub">Leave your details and we'll hold a seat with your name on it.</p>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 ·····" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+              </div>
+              <div class="form-group">
+                <label for="guests">Guests</label>
+                <select id="guests" name="guests" required>
+                  <option value="" disabled selected>Select</option>
+                  <option>1 – 2</option>
+                  <option>3 – 4</option>
+                  <option>5 – 6</option>
+                  <option>7+</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message <span class="optional">(optional)</span></label>
+              <textarea id="message" name="message" rows="3" placeholder="Any occasion or special request?"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Send Request</button>
+          </form>
+        </div>
+
+        <div class="visit__map reveal">
+          <iframe
+            src="https://www.google.com/maps?q=Indiranagar,+Bengaluru&output=embed"
+            title="Map of Maple & Bean café location in Indiranagar, Bengaluru"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="nav__logo footer__logo">
+            <svg class="nav__logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17 9h1.2a3 3 0 0 1 0 6H17"/>
+              <path d="M4 9h13v5.5A5.5 5.5 0 0 1 11.5 20h-2A5.5 5.5 0 0 1 4 14.5V9z"/>
+              <path d="M8 2.5c0 1.1-.9 1.4-.9 2.6M12 2.5c0 1.1-.9 1.4-.9 2.6"/>
+            </svg>
+            <span>Maple <em>&amp;</em> Bean</span>
+          </a>
+          <p>Your neighbourhood corner for handcrafted coffee, fresh bakes, and moments worth slowing down for.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.9 7.9L23.2 22h-6.4l-5-6.6L6 22H2.9l7.4-8.5L1 2h6.6l4.5 6L18.9 2zm-1.1 18h1.8L7.4 3.9H5.5L17.8 20z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#visit">Visit Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon – Fri<br><span>8:00 AM – 10:00 PM</span></li>
+            <li>Sat – Sun<br><span>9:00 AM – 11:00 PM</span></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li>12, Rosewood Lane,<br>Indiranagar, Bengaluru</li>
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:hello@mapleandbean.in">hello@mapleandbean.in</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2024</span> Maple &amp; Bean Café. All rights reserved.</p>
+        <p>Made with <span class="footer__heart">♥</span> and a lot of coffee.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer">
+    <button class="lightbox__close" id="lbClose" aria-label="Close viewer">&times;</button>
+    <button class="lightbox__arrow lightbox__arrow--prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox__arrow lightbox__arrow--next" id="lbNext" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <!-- Toast + Back to top -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
