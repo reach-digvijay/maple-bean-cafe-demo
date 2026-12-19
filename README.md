@@ -1,4 +1,4 @@
-# -Maple-Bean-Caf---demo
+#  Maple & Bean – Café-demo
 # ☕ Maple & Bean – Café Website
 
 A modern, elegant, and fully responsive website for **Maple & Bean**, a fictional neighbourhood café.
